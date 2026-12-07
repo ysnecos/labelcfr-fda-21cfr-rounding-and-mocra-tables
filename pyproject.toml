@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "labelcfr-mcp-server"
+version = "2026.12.7"
+description = "Browser FDA 21 CFR 101.9, 101.36, 201.66 OTC Drug Facts, MoCRA INCI & 16-section OSHA GHS SDS vector PDF generator."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Alex Gao", email = "support@dimdesk.com"}]
+dependencies = []
+
+[project.scripts]
+labelcfr-mcp = "mcp_server.server:main"

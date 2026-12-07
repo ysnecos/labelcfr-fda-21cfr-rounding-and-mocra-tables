@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.ysnecos/labelcfr",
+  "title": "LabelCFR Studio Engineering & Compliance MCP Server",
+  "description": "Browser FDA 21 CFR 101.9, 101.36, 201.66 OTC Drug Facts, MoCRA INCI & 16-section OSHA GHS SDS vector PDF generator.",
+  "version": "2026.12.7",
+  "websiteUrl": "https://labelcfr.com/",
+  "repository": {
+    "url": "https://github.com/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables",
+    "source": "github"
+  }
+}

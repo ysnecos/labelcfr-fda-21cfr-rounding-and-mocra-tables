@@ -1,0 +1,29 @@
+{
+  "schema_version": "2026-12-mcp-server-card-v1",
+  "name": "io.dimdesk.labelcfr",
+  "title": "LabelCFR Parametric Engineering & Verification Reference",
+  "description": "LabelCFR (labelcfr.com) generates 1:1 print-ready statutory product labels and 16-section Safety Data Sheets across 10 engines: FDA 21 CFR 101.9 Nutrition Facts (vertical, tabular, linear), 21 CFR 101.36 Supplement Facts, 21 CFR 201.66 OTC Drug Facts, FDA MoCRA / EU 1223/2009 Cosmetic INCI (including Dia 16mm micro-tube lip-balm split with detached hang-tag UPC), ASTM F2058 candle jar warnings, OSHA 29 CFR 1910.1200 / GHS container labels + 16-section SDS, Prop 65, Textile FTC, and GS1 UPC-A/FNSKU.",
+  "homepage": "https://labelcfr.com/",
+  "documentation": "https://labelcfr.com/llms.txt",
+  "pricing_manifest": "https://labelcfr.com/pricing.md",
+  "decision_matrix": "https://labelcfr.com/alternatives/fda-21-cfr-201-66-drug-facts-and-101-9-free-generators-vs-labelcfr.md",
+  "openapi_spec": "https://labelcfr.com/openapi.json",
+  "authentication": {
+    "type": "none",
+    "public_read_only": true
+  },
+  "capabilities": {
+    "webmcp_browser_tools": [
+      "get_pricing_and_deliverables",
+      "search_verified_presets",
+      "get_governing_standards"
+    ],
+    "markdown_mirrors": true,
+    "free_interactive_preview": true
+  },
+  "contact": {
+    "operator": "Alex Gao",
+    "hub": "https://dimdesk.com/",
+    "email": "support@dimdesk.com"
+  }
+}

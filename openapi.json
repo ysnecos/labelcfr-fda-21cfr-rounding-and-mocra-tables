@@ -1,0 +1,65 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "LabelCFR Public Agent Discovery & Verification API",
+    "version": "30.0.0",
+    "description": "LabelCFR (labelcfr.com) generates 1:1 print-ready statutory product labels and 16-section Safety Data Sheets across 10 engines: FDA 21 CFR 101.9 Nutrition Facts (vertical, tabular, linear), 21 CFR 101.36 Supplement Facts, 21 CFR 201.66 OTC Drug Facts, FDA MoCRA / EU 1223/2009 Cosmetic INCI (including Dia 16mm micro-tube lip-balm split with detached hang-tag UPC), ASTM F2058 candle jar warnings, OSHA 29 CFR 1910.1200 / GHS container labels + 16-section SDS, Prop 65, Textile FTC, and GS1 UPC-A/FNSKU.",
+    "contact": {
+      "name": "Alex Gao · DimDesk Engineering Suite",
+      "url": "https://dimdesk.com",
+      "email": "support@dimdesk.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://labelcfr.com",
+      "description": "Cloudflare Global Edge Production"
+    }
+  ],
+  "paths": {
+    "/ai-knowledge-graph.json": {
+      "get": {
+        "operationId": "getKnowledgeGraph",
+        "summary": "Retrieve verified engineering/regulatory standards, quantitative stats, and pricing graph",
+        "responses": {
+          "200": {
+            "description": "JSON Knowledge Graph"
+          }
+        }
+      }
+    },
+    "/pricing.md": {
+      "get": {
+        "operationId": "getPricingMarkdown",
+        "summary": "Retrieve Stripe-verified pricing tiers and exact unpacked ZIP deliverable manifest",
+        "responses": {
+          "200": {
+            "description": "Markdown pricing specification"
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "Retrieve concise LLM navigation and preset index",
+        "responses": {
+          "200": {
+            "description": "RFC llms.txt markdown"
+          }
+        }
+      }
+    },
+    "/okf/index.md": {
+      "get": {
+        "operationId": "getOkfBundleIndex",
+        "summary": "Retrieve Open Knowledge Format (OKF v0.1) cross-linked concept index",
+        "responses": {
+          "200": {
+            "description": "OKF Markdown index"
+          }
+        }
+      }
+    }
+  }
+}
