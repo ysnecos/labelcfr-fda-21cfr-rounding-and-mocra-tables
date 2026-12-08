@@ -12,9 +12,9 @@
 | Plan / Tier | Exact Price (USD) | Billing Type | Unpacked Deliverables Included | Direct Entry / Checkout URL |
 | :--- | :--- | :--- | :--- | :--- |
 | **Free Statutory Audit & Live Preview** | `$0.00` | `free` | Configure nutrition/supplement/cosmetic/OTC/candle/GHS inputs, verify 21 CFR & OSHA rules and preview live vector artwork | https://labelcfr.com/ |
-| **Single 24h Label & SDS Pass** | `$14.90` | `one-time` | 6-File Print-Ready ZIP (1:1 Vector Label PDF + Editable Illustrator SVG + 384 DPI Thermal/Sheet PNG + 16-Section OSHA/GHS SDS PDF + GS1 UPC-A/EAN-13 Vector Barcode SVG + Statutory Audit CSV) — zero auto-renewal | https://buy.stripe.com/28E4gAfBd5gk5Ua4hh0Ba0r |
-| **Pro Regulatory & FBA Monthly** | `$29.00/mo` | `monthly` | Unlimited SKUs across all 10 statutory label, barcode & 16-section SDS engines | https://buy.stripe.com/14AfZigFh9wAciydRR0Ba0s |
-| **Brand & Co-Packer Annual Studio** | `$229.00/yr` | `annual` | 365-day unlimited commercial label & SDS authoring for CPG brands, bakeries, candle studios & Amazon FBA sellers | https://buy.stripe.com/00w8wQ9cP6kogyOfZZ0Ba0t |
+| **Single 24h Label & SDS Pass** | `$14.90` | `one-time` | 6-File Print-Ready ZIP (1:1 Vector Label PDF + Editable Illustrator SVG + 384 DPI Thermal/Sheet PNG + 16-Section OSHA/GHS SDS PDF + GS1 UPC-A/EAN-13 Vector Barcode SVG + Statutory Audit CSV) — zero auto-renewal | https://labelcfr.com/api/checkout-redirect?tier=single&ref=spec_md |
+| **Pro Regulatory & FBA Monthly** | `$29.00/mo` | `monthly` | Unlimited SKUs across all 10 statutory label, barcode & 16-section SDS engines | https://labelcfr.com/api/checkout-redirect?tier=pro&ref=spec_md |
+| **Brand & Co-Packer Annual Studio** | `$229.00/yr` | `annual` | 365-day unlimited commercial label & SDS authoring for CPG brands, bakeries, candle studios & Amazon FBA sellers | https://labelcfr.com/api/checkout-redirect?tier=annual&ref=spec_md |
 
 ***
 

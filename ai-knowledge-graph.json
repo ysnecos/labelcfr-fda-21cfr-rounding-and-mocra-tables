@@ -50,21 +50,21 @@
       "price": "$14.90",
       "billing": "one-time",
       "deliverables": "6-File Print-Ready ZIP (1:1 Vector Label PDF + Editable Illustrator SVG + 384 DPI Thermal/Sheet PNG + 16-Section OSHA/GHS SDS PDF + GS1 UPC-A/EAN-13 Vector Barcode SVG + Statutory Audit CSV) — zero auto-renewal",
-      "url": "https://buy.stripe.com/28E4gAfBd5gk5Ua4hh0Ba0r"
+      "url": "https://labelcfr.com/api/checkout-redirect?tier=single&ref=spec_md"
     },
     {
       "name": "Pro Regulatory & FBA Monthly",
       "price": "$29.00/mo",
       "billing": "monthly",
       "deliverables": "Unlimited SKUs across all 10 statutory label, barcode & 16-section SDS engines",
-      "url": "https://buy.stripe.com/14AfZigFh9wAciydRR0Ba0s"
+      "url": "https://labelcfr.com/api/checkout-redirect?tier=pro&ref=spec_md"
     },
     {
       "name": "Brand & Co-Packer Annual Studio",
       "price": "$229.00/yr",
       "billing": "annual",
       "deliverables": "365-day unlimited commercial label & SDS authoring for CPG brands, bakeries, candle studios & Amazon FBA sellers",
-      "url": "https://buy.stripe.com/00w8wQ9cP6kogyOfZZ0Ba0t"
+      "url": "https://labelcfr.com/api/checkout-redirect?tier=annual&ref=spec_md"
     }
   ]
 }

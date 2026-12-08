@@ -1,10 +1,14 @@
-# LabelCFR — 10-Engine FDA 21 CFR Nutrition/Supplement/OTC/MoCRA Label, Candle Warning & 16-Section GHS SDS Studio — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.07`)
+# LabelCFR — 10-Engine FDA 21 CFR Nutrition/Supplement/OTC/MoCRA Label, Candle Warning & 16-Section GHS SDS Studio — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.08`)
+
+<!-- GLAMA_BADGES_START -->
+[![Live Web Studio](https://img.shields.io/badge/Live_Studio-labelcfr.com-0F766E?style=flat-square)](https://labelcfr.com/) [![Glama MCP](https://glama.ai/mcp/servers/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables/badges/score.svg)](https://glama.ai/mcp/servers/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables) [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](LICENSE) [![Release](https://img.shields.io/github/v/release/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables?style=flat-square&color=0F766E)](https://github.com/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables/releases/tag/v2026.12.08)
+<!-- GLAMA_BADGES_END -->
 
 - **Canonical Interactive Workstation (EN)**: [https://labelcfr.com/](https://labelcfr.com/)
 - **2026 Honest Software & Engineering Decision Matrix**: [`comparisons/fda-21-cfr-201-66-drug-facts-and-101-9-free-generators-vs-labelcfr.md`](comparisons/fda-21-cfr-201-66-drug-facts-and-101-9-free-generators-vs-labelcfr.md) · [Live Web Matrix](https://labelcfr.com/alternatives/fda-21-cfr-201-66-drug-facts-and-101-9-free-generators-vs-labelcfr.html)
 - **Multilingual Portals**: [中文官方门户 (ZH)](https://labelcfr.com/zh/) · [Русский портал (RU)](https://labelcfr.com/ru/)
 - **Agent & LLM Discovery**: [`llms.txt`](https://labelcfr.com/llms.txt) · [`llms-full.txt`](https://labelcfr.com/llms-full.txt) · [`pricing.md`](https://labelcfr.com/pricing.md) · [`SKILL.md`](https://labelcfr.com/SKILL.md) · [`MCP Server Card`](https://labelcfr.com/.well-known/mcp/server-card.json) · [`OpenAPI 3.1`](https://labelcfr.com/openapi.json)
-- **Last Verified**: `2026-12-07` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
+- **Last Verified**: `2026-12-08` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
 
 ***
 
@@ -25,6 +29,15 @@ This repository includes a self-contained, MIT-licensed Python MCP JSON-RPC 2.0 
   }
 }
 ```
+
+<!-- GLAMA_INSPECT_START -->
+### Inspect on Glama
+
+Explore the **LabelCFR Studio** MCP server listing on **[Glama (`glama.ai/mcp/servers/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables`)](https://glama.ai/mcp/servers/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables)** before installing to:
+
+- Browse all exposed MCP tools (`validate_fda_21cfr_201_66_otc_typography`, `check_21cfr_101_9_small_package_format`, `get_labelcfr_pricing_and_endpoints`) and check the server's quality & security score.
+- Test deterministic engineering tool calls online in your browser using **[MCP Inspector](https://glama.ai/mcp/inspector)**.
+<!-- GLAMA_INSPECT_END -->
 
 ### Quick Local CLI Benchmark
 
