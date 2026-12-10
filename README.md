@@ -1,5 +1,15 @@
 # LabelCFR — 10-Engine FDA 21 CFR Nutrition/Supplement/OTC/MoCRA Label, Candle Warning & 16-Section GHS SDS Studio — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.08`)
 
+<!-- VIDEO_WALKTHROUGH_2026 -->
+## 30-Second 1080p Live CAD / Workbook Walkthrough
+
+[![LabelCFR — 30s 1080p FDA 21 CFR 101.9 Nutrition Facts & MoCRA/INCI Vector Generator Walkthrough](https://github.com/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables/releases/download/v2026.12.11/05_LabelCFR_Poster_1920x1080.png)](https://github.com/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables/releases/download/v2026.12.11/05_LabelCFR_30s_1080p_YouTube_Reddit.mp4)
+
+- **Watch / Download 16:9 1080p MP4**: [05_LabelCFR_30s_1080p_YouTube_Reddit.mp4](https://github.com/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables/releases/download/v2026.12.11/05_LabelCFR_30s_1080p_YouTube_Reddit.mp4)
+- **Watch / Download 9:16 Vertical Shorts/Pinterest MP4**: [05_LabelCFR_30s_1080x1920_Shorts_Pinterest.mp4](https://github.com/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables/releases/download/v2026.12.11/05_LabelCFR_30s_1080x1920_Shorts_Pinterest.mp4)
+- **Try the Live Zero-Login Tool**: [https://labelcfr.com](https://labelcfr.com)
+<!-- /VIDEO_WALKTHROUGH_2026 -->
+
 <!-- GLAMA_BADGES_START -->
 [![Live Web Studio](https://img.shields.io/badge/Live_Studio-labelcfr.com-0F766E?style=flat-square)](https://labelcfr.com/) [![Glama MCP](https://glama.ai/mcp/servers/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables/badges/score.svg)](https://glama.ai/mcp/servers/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables) [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](LICENSE) [![Release](https://img.shields.io/github/v/release/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables?style=flat-square&color=0F766E)](https://github.com/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables/releases/tag/v2026.12.08)
 <!-- GLAMA_BADGES_END -->
