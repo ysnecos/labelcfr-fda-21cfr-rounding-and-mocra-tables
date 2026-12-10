@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.ysnecos/labelcfr-mcp",
-  "title": "LabelCFR FDA 21 CFR & GHS",
-  "description": "FDA 21 CFR 201.66 OTC Drug Facts typography & 101.9 Nutrition Facts compliance validator.",
+  "name": "com.labelcfr/labelcfr-mcp",
+  "title": "LabelCFR FDA 21 CFR Compliance",
+  "description": "Deterministic FDA 21 CFR 101.9 Nutrition rounding, 201.66 Drug Facts & MoCRA INCI audit.",
   "websiteUrl": "https://labelcfr.com/",
   "repository": {
     "url": "https://github.com/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables",
     "source": "github"
   },
-  "version": "2026.12.8",
+  "version": "2026.12.11",
   "remotes": [
     {
       "type": "streamable-http",
